@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="yd9Yq{1A$=B45E2SYBFC" x="0" y="0"></block><block type="pxt-on-start" id="{K0a%9Vk{Ns3Ih_,Ynd~" x="-50" y="353"><statement name="HANDLER"><block type="device_show_leds" id="3.k9l~R:F7.Hv}Ed#tYi"><field name="LEDS">`
+        . # . # . 
+        . . . # . 
+        . # . # . 
+        . . # . . 
+        . . . . .
+        `</field></block></statement></block></xml>
